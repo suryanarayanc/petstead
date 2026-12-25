@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3wpfpn7dchj1i.js"
+3:"/_next/static/chunks/36asf0ib0pcb4.js"
+4:"/_next/static/chunks/2wt58nolxkpq3.js"
+5:I[38286,["$2","$3","$4"],"Providers"]
+6:I[84010,["$2","$3"],"ReadingProvider"]
+7:I[38685,["$2","$3"],"MotionProvider"]
+8:I[89782,["$2","$3"],"InputModality"]
+9:I[39756,["$2","$3"],"default"]
+a:"/_next/static/chunks/04o28rqwfcw95.js"
+b:I[58298,["$2","$3","$a"],"default"]
+c:I[37457,["$2","$3"],"default"]
+d:I[7801,["$2","$3","$4"],"SiteShell"]
+e:I[38286,["$2","$3","$4"],"ActionLink"]
+10:"/_next/static/chunks/25o_f3lvflm7y.js"
+11:"/_next/static/chunks/2muikcmh0u723.js"
+12:I[81858,["$2","$3","$10","$11"],"Home"]
+13:I[97367,["$2","$3"],"OutletBoundary"]
+14:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2","$3"],"$16"]
+19:"MetadataBoundary"
+1a:I[97367,["$2","$3"],"$19"]
+1c:I[68027,["$2","$3"],"default",1]
+:HL["/_next/static/chunks/0kugozydq3kz4.css","style"]
+:HC["/",""]
+f:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{}],[["$","script","script-0",{"src":"/_next/static/chunks/25o_f3lvflm7y.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2muikcmh0u723.js","async":true,"nonce":"$undefined"}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kugozydq3kz4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3wpfpn7dchj1i.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/36asf0ib0pcb4.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"data-motion":"standard","lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"children":[["$","a",null,{"className":"skip-link","href":"#main-content","children":"Skip to content"}],null,["$","$L5",null,{"children":["$","$L6",null,{"children":[["$","$L7",null,{}],["$","$L8",null,{}],["$","$L9",null,{"parallelRouterKey":"children","error":"$b","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/_next/static/chunks/04o28rqwfcw95.js","async":true,"nonce":"$undefined"}]],"template":["$","$Lc",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Ld",null,{"children":["$","div",null,{"className":"not-found container","children":[["$","span",null,{"className":"eyebrow","children":"404 · A LITTLE DETOUR"}],["$","h1",null,{"children":["Let’s get you",["$","br",null,{}],"back home."]}],["$","p",null,{"children":"We couldn’t find that page. Your next helpful step is just below."}],["$","$Le",null,{"href":"/","children":"Back to home →"}],["$","$Le",null,{"href":"/services/","variant":"secondary","children":"Explore services"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]}]]}],"p":false,"v":null},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":"$L18"}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":"$L1b"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1c",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0kugozydq3kz4.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"fescmM0vXUEIIn83qG8pC"}
+18:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1d:I[27201,["$2","$3"],"IconMark"]
+15:null
+1b:[["$","title","0",{"children":"Homekind — A little care. A better home."}],["$","meta","1",{"name":"description","content":"Compare cleaning, maintenance and repair services in the Austin area. Check your ZIP code and try a sample service request."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://homekind.example/"}],["$","meta","4",{"property":"og:title","content":"Homekind — Thoughtful home services"}],["$","meta","5",{"property":"og:description","content":"Compare cleaning, maintenance and repair services in the Austin area. Check your ZIP code and try a sample service request."}],["$","meta","6",{"property":"og:site_name","content":"Homekind"}],["$","meta","7",{"property":"og:image","content":"https://homekind.example/images/hero.webp"}],["$","meta","8",{"property":"og:image:width","content":"1800"}],["$","meta","9",{"property":"og:image:height","content":"1200"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Homekind — Thoughtful home services"}],["$","meta","13",{"name":"twitter:description","content":"Compare cleaning, maintenance and repair services in the Austin area. Check your ZIP code and try a sample service request."}],["$","meta","14",{"name":"twitter:image","content":"https://homekind.example/images/hero.webp"}],["$","meta","15",{"name":"twitter:image:width","content":"1800"}],["$","meta","16",{"name":"twitter:image:height","content":"1200"}],["$","link","17",{"rel":"icon","href":"/favicon.svg"}],["$","$L1d","18",{}]]
